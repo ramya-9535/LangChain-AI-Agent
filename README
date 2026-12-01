@@ -1,46 +1,61 @@
-# Generative AI Learning Lab
+# LangChain AI Agent
 
-A collection of hands-on projects and experiments exploring Artificial Intelligence, Generative AI, Large Language Models (LLMs), embeddings and NLP.
+## Overview
 
-This repository documents my learning journey through practical implementations of AI concepts.
+This project demonstrates a simple AI Agent built using LangChain and Groq. It explores how AI agents interact with external tools to answer user queries.
 
-## Projects
+## Technologies Used
 
-### 1. LLM Chatbot
-- Integrated Groq API using the OpenAI-compatible client.
-- Explored system prompts and conversation history.
-- Implemented streaming responses.
-- Explored token counting and conversation summarization.
-
-### 2. Sentiment Analysis and Text Classification
-- Explored Hugging Face Transformers.
-- Implemented zero-shot text classification.
-- Experimented with classifying text into different categories.
-
-### 3. Text Embeddings
-- Explored text-to-vector conversion.
-- Learned semantic representation and similarity.
-- Understood the role of embeddings in RAG systems.
-
-### 4. AI and React Experiments
-- Hands-on experiments with AI application development.
-- Explored connecting frontend interfaces with AI functionality.
-
-## Technologies
 - Python
-- Groq API
-- OpenAI Python SDK
-- Hugging Face Transformers
-- Sentence Transformers
-- React
-- NLP
-- LLMs
-- Text Embeddings
+- LangChain
+- Groq LLM (GPT-OSS-20B)
+- Tavily Search
+- uv (Python package manager)
 
-## Purpose
+## Features
 
-My goal is to understand AI concepts through practical implementation, strengthen my development skills and gradually build real-world Generative AI applications.
+- Conversational AI Agent
+- Custom weather tool integration
+- Web search using Tavily
+- Tool calling through LangChain's `create_agent()`
+- Conversation history management
 
-This repository will continue to grow as I explore new concepts and build more projects.
+## Concepts Learned
 
-**Learning by building, experimenting and improving!**
+- Fundamentals of AI Agents
+- LangChain wrappers
+- Conversational loops
+- Agent creation using `create_agent()`
+- Tool integration and execution
+- Web search integration
+- Model Context Protocol (MCP) fundamentals
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   `git clone https://github.com/ramya-9535/LangChain-AI-Agent`
+
+2. Navigate into the project:
+
+   `cd LangChain-AI-Agent`
+
+3. Install dependencies:
+
+   `uv sync`
+
+4. Create a `.env` file and add your API keys:
+
+   `GROQ_API_KEY=your_groq_api_key`
+
+   `TAVILY_API_KEY=your_tavily_api_key`
+
+5. Run the project:
+
+   `uv run agent.py`
+
+## Learning Outcome
+
+This project helped me understand how AI agents use LLMs and external tools to perform tasks beyond simple text generation.
+
+**Note:** The weather tool currently returns sample hardcoded data for demonstration purposes.
